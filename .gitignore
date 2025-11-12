@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Runtime folders
+dist/
+build/
+coverage/
+
+# OS files
+.DS_Store
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Package lock
+package-lock.json
+
+# Temp files
+*.tgz
+
+# Optional: local overrides
+local.env
